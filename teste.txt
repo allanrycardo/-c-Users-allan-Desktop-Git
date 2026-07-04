@@ -1,0 +1,9 @@
+Grupo: Configurando o Ambiente
+Aula: Terminal
+
+Descrição:
+O terminal é uma ferramenta essencial para navegar pelo computador via linha de comando. Recomendo o git bash para Windows, pois facilita a navegação. No Linux, o terminal padrão já é adequado. No Visual Studio Code, é possível abrir o terminal internamente. Mesmo que eu use o ZSH, você pode configurar o git bash para seguir as aulas. Sempre verifique se está usando o terminal correto para uma experiência consistente.
+
+Duração: 3min 13s
+	
+ ...
